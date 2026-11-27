@@ -1,5 +1,7 @@
 # Cossacks 3 – Mac fix (CrossOver / Wine)
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20this%20fix-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/thomasbloder)
+
 Fixes the two graphics bugs that make the Windows version of **Cossacks 3** hard to play on a Mac through **CrossOver** (or other Wine-based tools):
 
 | Problem | Cause | Fix |
@@ -86,3 +88,7 @@ Dumping the minimap texture with the game's own script function `GUIMiniMapSaveT
 ## Credits
 
 - Shader analysis builds on Paul Gofman's comments in WineHQ bug 44560.
+
+## Support
+
+If this fix saved your game, you can buy me a coffee on Ko-fi: **[ko-fi.com/thomasbloder](https://ko-fi.com/thomasbloder)** ☕
