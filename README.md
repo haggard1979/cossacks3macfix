@@ -17,7 +17,7 @@ Tested with the Steam version of Cossacks 3 in CrossOver on an Apple-Silicon Mac
 
 1. Install Cossacks 3 with **Windows Steam inside CrossOver** and start it once.
 2. Quit the game.
-3. Download `cossacks3-mac-fix.sh`, open **Terminal**, and run:
+3. Download [`cossacks3-mac-fix.sh`](https://github.com/haggard1979/cossacks3macfix/raw/main/cossacks3-mac-fix.sh) (or click the file above, then the download button ⤓), open **Terminal**, and run:
 
    ```bash
    bash ~/Downloads/cossacks3-mac-fix.sh

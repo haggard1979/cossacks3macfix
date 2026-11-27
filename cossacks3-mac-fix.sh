@@ -1,6 +1,7 @@
 #!/bin/bash
 # =============================================================================
 #  Cossacks 3 – Mac fix (CrossOver / Wine on macOS)
+#  https://github.com/haggard1979/cossacks3macfix
 #
 #  Fixes two long-standing rendering bugs when running the Windows (Steam)
 #  version of Cossacks 3 through CrossOver/Wine on macOS:
@@ -89,7 +90,7 @@ find_game_dir() {
 MODE="fix"
 if [ "${1:-}" = "--restore" ]; then MODE="restore"; shift; fi
 if [ "${1:-}" = "-h" ] || [ "${1:-}" = "--help" ]; then
-    sed -n '2,32p' "$0" | sed 's/^# \{0,1\}//'
+    sed -n '3,29p' "$0" | sed 's/^# \{0,1\}//'
     exit 0
 fi
 
